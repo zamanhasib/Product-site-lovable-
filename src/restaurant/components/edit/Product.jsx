@@ -6,34 +6,35 @@ export default ({ inputs, submit, product }) => {
       style={{
         backgroundColor: "white",
         marginLeft: "250px",
-        paddingBottom: "400px"
+        paddingBottom: "400px",
       }}
     >
       <div
         className="container"
         style={{
-          marginLeft: "20px",
-          paddingTop: "20px"
+          paddingLeft: "35px",
+          paddingRight: "35px",
+          paddingTop: "20px",
         }}
       >
         <h1 className="font-weight-bold">Edit Product</h1>
         <div className="col">
           <form
-            onSubmit={e => submit(e)}
+            onSubmit={(e) => submit(e)}
             style={{
               padding: "40px",
-              marginRight: "20px"
+              marginRight: "20px",
             }}
           >
             <div
               className="form-group"
               style={{
-                paddingBottom: "20px"
+                paddingBottom: "20px",
               }}
             >
               <label>Name</label>
               <input
-                onChange={e => inputs(e)}
+                onChange={(e) => inputs(e)}
                 name="name"
                 type="text"
                 className="form-control"
@@ -45,12 +46,12 @@ export default ({ inputs, submit, product }) => {
             <div
               className="form-group"
               style={{
-                paddingBottom: "20px"
+                paddingBottom: "20px",
               }}
             >
               <label>Image display</label>
               <input
-                onChange={e => inputs(e)}
+                onChange={(e) => inputs(e)}
                 name="imageProduct"
                 type="text"
                 className="form-control"
@@ -62,12 +63,12 @@ export default ({ inputs, submit, product }) => {
             <div
               className="form-group"
               style={{
-                paddingBottom: "20px"
+                paddingBottom: "20px",
               }}
             >
               <label>Description</label>
               <input
-                onChange={e => inputs(e)}
+                onChange={(e) => inputs(e)}
                 name="description"
                 type="text"
                 className="form-control"
@@ -79,12 +80,12 @@ export default ({ inputs, submit, product }) => {
             <div
               className="form-group"
               style={{
-                paddingBottom: "20px"
+                paddingBottom: "20px",
               }}
             >
               <label>Price</label>
               <input
-                onChange={e => inputs(e)}
+                onChange={(e) => inputs(e)}
                 name="price"
                 type="text"
                 className="form-control"
@@ -98,7 +99,7 @@ export default ({ inputs, submit, product }) => {
               className="btn btn-primary"
               style={{
                 backgroundColor: "#FF2068",
-                borderColor: "#FF2068"
+                borderColor: "#FF2068",
               }}
             >
               Save
